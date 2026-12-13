@@ -1,0 +1,6 @@
+{
+  "name": "Transit & Parcel Receipt Studio",
+  "description": "Personal transit and parcel expense record studio with Google Maps route integration, reference comparison, and PDF/PNG export.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

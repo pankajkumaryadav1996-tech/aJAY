@@ -1,0 +1,105 @@
+{
+  "executedAt": "2026-12-13T15:24:01.287Z",
+  "results": [
+    {
+      "name": "1. App Boot, Desktop Layout & Google-Only Map Section Verified",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "2. Passenger Name Default (\"Ajay\") & Lock/Unlock Toggle",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "3. Rapido Cab & Rapido Parcel Blocked Until Reference Uploaded",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "4. Live Places Autocomplete Suggestions & Selection",
+      "status": "PASS",
+      "detail": "Dwarka sector 21 metro Sector 21, Dwarka, Delhi"
+    },
+    {
+      "name": "5. Near Me Button & Selectable Nearby Locations Picker",
+      "status": "PASS",
+      "detail": "8 places loaded; selected SellRight by Spinny | Sell Used Cars Helpline, Connaugh"
+    },
+    {
+      "name": "6. Nearby Picker (Drop) + Geocoded Pickup/Drop",
+      "status": "PASS",
+      "detail": "28.6304,77.2177 -> 28.5553,77.0857"
+    },
+    {
+      "name": "7. Google Routes API (DRIVE) + Interactive Map Pin Reverse Geocoding",
+      "status": "PASS",
+      "detail": "Est. Distance: 18.78 km Est. Duration: 34 min"
+    },
+    {
+      "name": "8. Exact Two-Decimal INR Reconciliation & Mismatch Blocking",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "9. Trip Time Consistency & Overnight Midnight Crossing Validation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "10. Page 2 Clean Map-Only Route Renders Directly Out-Of-The-Box",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "11. Stale Preview Indicator & Regenerate Personal Record (Cab)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "12. Page 1 / Page 2 Preview & Full-Screen Modal",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "13. Reference Comparison Mode (Cab P1, P2, Overlay, Pixel Diff, Report)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "14. Export Uber Cab PDF Directly (2 Pages, 612x792pt Validated)",
+      "status": "PASS",
+      "detail": "251437 bytes"
+    },
+    {
+      "name": "15. Export Uber Cab PNGs (P1, P2, Combined) Validated",
+      "status": "PASS",
+      "detail": "1632x2112"
+    },
+    {
+      "name": "16. Complete Uber Parcel Workflow (TWO_WHEELER, PDF, PNG P1 & P2)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "17. Print Action & Two-Page Print Layout + Map Image Verified",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "18. Denied Geolocation Permission Actionable Error Handling",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "19. Unavailable API Error Handling & Mobile Layout (390x844, No Overflow)",
+      "status": "PASS",
+      "detail": "390/390"
+    },
+    {
+      "name": "20. Zero Uncaught Page Errors or Unexpected Console Errors",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}
